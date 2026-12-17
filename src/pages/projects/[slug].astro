@@ -74,19 +74,21 @@ const { project } = Astro.props as { project: Project };
     {project.slug === 'android-memo' && (
       <section aria-labelledby="memo-features-heading" class="memo-feature-showcase">
         <h2 id="memo-features-heading">主な機能・最新アップデート</h2>
-        <p class="muted">開発版 0.7.0-dev。最新のREADME・仕様書に基づいて掲載しています。</p>
+        <p class="muted">開発版 0.10.0-dev。最新のREADME・仕様書に基づいて掲載しています。</p>
         <div class="memo-feature-grid">
           {[
             { title: 'リーディングモード', description: 'Mozilla Readabilityで公開Web記事の本文を抽出。読みやすい全画面表示で閲覧できます。' },
-            { title: '端末標準の日本語翻訳', description: 'Androidの対応端末ではリーダー内で日本語訳を表示し、原文と切り替えできます。翻訳に対応する端末と必要な言語データが必要です。' },
+            { title: 'ブラウザー翻訳', description: 'リーダーから元記事を標準ブラウザーで開き、ブラウザー側の翻訳機能を利用します。翻訳結果はアプリ内へ戻りません。' },
             { title: 'ループスクロール', description: '通常一覧・ピン留め・アーカイブ・タグフォルダで、先頭と末尾をつないで移動できます。余白がある場合は下寄せ表示になります。' },
             { title: 'スクロール振動', description: '1行分のスクロールで振動。設定からオフ・弱・中・強を選択できます。' },
             { title: 'タグ別フォルダ', description: 'タグごとにメモを分類し、フォルダ内の件数を表示。最近使ったタグの候補も表示します。' },
             { title: '自動タグ付け', description: 'URLの入力で「web」、店名の入力で「買い物」を保存時に自動追加します。' },
             { title: 'ピン留め・手動並び替え', description: '長押しメニューから上下移動し、希望する行で固定。ピン留め専用一覧も利用できます。' },
             { title: '共有から登録', description: 'Androidの共有メニューからURL・テキスト・画像・ファイルを取り込み、メモやタグを付けて保存します。' },
+            { title: '記事のオフライン保存', description: '取得した記事本文と対応写真を端末に保存し、通信なしで閲覧できます。保存記事はZIPバックアップの対象外です。' },
+            { title: '写真撮影添付', description: '新規メモでカメラ撮影した写真を1枚添付できます。長辺2048px以内のJPEGに縮小して保存します。' },
             { title: 'サイトアイコン', description: 'HTTPSサイトのアイコンを取得し、端末内にキャッシュ。取得済みのアイコンはオフラインでも利用できます。' },
-            { title: 'アーカイブ・バックアップ', description: 'メモを削除せずに整理。JSONの書き出し・追加復元に対応します。添付本体やピン位置はバックアップ対象外です。' }
+            { title: 'アーカイブ・バックアップ', description: 'メモを削除せずに整理。撮影写真を含むZIPバックアップ・追加復元に対応。共有受信の添付本体、オフライン保存記事、ピン位置は対象外です。' }
           ].map((feature) => (
             <article class="memo-feature">
               <h3>{feature.title}</h3>
@@ -94,7 +96,7 @@ const { project } = Astro.props as { project: Project };
             </article>
           ))}
         </div>
-        <p class="muted">検証状況：ビルド・単体試験66件は成功。現行機能の実機動作・実用テストは利用者確認済みです。記事本文の取得や外部サイト閲覧には通信が必要です。</p>
+        <p class="muted">検証状況：リポジトリの開発版READMEと試験記録を参照。現行機能の実機動作・実用テストは利用者確認済みです。未保存の記事取得や外部サイト閲覧には通信が必要です。保存済み記事はオフライン閲覧できます。</p>
       </section>
     )}
     {project.tested && <p class="muted">動作確認：利用者による実機動作・実用テスト確認済み（現行機能）。将来予定の機能やすべての動作環境を保証するものではありません。</p>}
