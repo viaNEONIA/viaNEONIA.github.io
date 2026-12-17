@@ -81,7 +81,7 @@ export const projects: Project[] = [
     description: 'URL・文章・画像・ファイルをまとめて管理するAndroidメモアプリ。Mozilla Readabilityによる記事表示と外部ブラウザー翻訳、ループスクロール、タグ別フォルダ、ピン留め、アーカイブに対応。v0.10.0-dev。写真撮影添付、記事の画像表示・オフライン保存に対応。現行機能の実機動作・実用テストは利用者確認済み。',
     status: '開発中', repository: 'https://github.com/viaNEONIA/Android-Memo', featured: true,
     tested: true,
-    highlights: ["Androidの共有メニューからURL・テキスト・画像・ファイルを保存","Mozilla Readabilityによる記事本文表示と端末標準の日本語翻訳","タグ別フォルダ、ピン留め、アーカイブ、ループスクロール","撮影写真を含むZIPバックアップ・追加復元に対応"],
+    highlights: ["Androidの共有メニューからURL・テキスト・画像・ファイルを保存","Mozilla Readabilityによる記事本文表示と外部ブラウザー翻訳","タグ別フォルダ、ピン留め、記事のオフライン保存、ループスクロール","撮影写真を含むZIPバックアップ・追加復元に対応"],
   },
   {
     slug: 'stocklite', name: 'StockLite', category: 'Webアプリ・PWA',
