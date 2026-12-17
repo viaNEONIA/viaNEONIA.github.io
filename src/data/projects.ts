@@ -13,6 +13,36 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: 'conduit-calculator', name: 'Conduit Calculator', category: 'Webアプリ・PWA',
+    description: '電気設備工事向けの電線管サイズ概算計算PWA。Excel計算表のケーブル352件・配管67件を移植し、標準／高充填モード、入力自動保存、結果コピーに対応。計算は概略選定用で、規程適合や通線性の判定は行いません。',
+    status: '開発中', repository: 'https://github.com/viaNEONIA/ConduitCalculator', featured: true, tested: true,
+    highlights: ['Excel計算表のデータと計算式をWebへ移植','ケーブル検索・種類絞り込み・複数行入力','標準／高充填モードと計算条件の保存','概略選定用。施工条件と最新資料で最終確認が必要'],
+  },
+  {
+    slug: 'untenkiroku', name: '走行メモ', category: 'Webアプリ・PWA',
+    description: '運転開始・終了時刻、距離計、給油量を記録するスマートフォン向けPWA。距離計の写真OCR、前回との差分、日次CSV出力、JSONバックアップに対応。GPSや車両状態との自動連動はありません。',
+    status: '開発中', repository: 'https://github.com/viaNEONIA/untenkiroku', featured: true,
+    highlights: ['運転開始・終了ボタンで経過時間を記録','距離計を写真OCRまたは手入力で保存','前回記録との差分と給油量を日次集計','Excel用CSVとJSONバックアップに対応'],
+  },
+  {
+    slug: 'uchistock3rd', name: 'うちストック3rd', category: 'Androidアプリ',
+    description: 'Android 10以降向けの家庭在庫管理アプリ。Compose/Roomによる基盤、購入・消費・期限別ロットの管理を段階的に開発中。READMEのPhase 1-A記録は古く、後続機能の実機結果は別途確認が必要です。',
+    status: '開発中', repository: 'https://github.com/viaNEONIA/uchistock3rd', featured: true,
+    highlights: ['ロット単位の在庫と期限を管理','購入・消費の履歴と在庫変動を記録','Androidネイティブの画面とローカルDBを採用','開発フェーズごとの実装・試験範囲を管理'],
+  },
+  {
+    slug: 'uchistock2nd', name: 'うちストック2nd', category: 'Androidアプリ',
+    description: '家庭の在庫・購入・消費・買い物・簡易家計簿を扱うAndroidアプリ。リポジトリのREADMEはPhase 1-Aの古い記述のため、最新実装の詳細は未確認です。',
+    status: '開発中', repository: 'https://github.com/viaNEONIA/uchistock2nd',
+    highlights: ['在庫・購入・消費の統合管理を目指す','買い物リストと簡易家計簿を計画','現行機能と計画機能の区別を要確認'],
+  },
+  {
+    slug: 'virtualnpc', name: 'VirtualNPC', category: 'DayZ MOD',
+    description: 'DayZ向け仮想NPC生活シミュレーション。Chernarus、Expansion AI Bridge、個体JSONを基盤とする設計。READMEでは仕様承認済み・実装前と記載されています。',
+    status: '設計段階', repository: 'https://github.com/viaNEONIA/VirtualNPC',
+    highlights: ['NPC生活シミュレーションの統合仕様','仮想NPCとゲーム内AIの連携設計','JSON保存と検証手順を文書化'],
+  },
+  {
     slug: 'raku-calendar', name: 'rakuCalendar', category: 'Webアプリ・PWA',
     description: 'スマートフォン向けの1日単位の予定表PWA。縦の時間軸で予定の重複・現在時刻・所要時間を表示し、表示／編集モード、画像1枚の添付、JSONバックアップ、ICS入出力に対応。',
     status: '開発中', repository: 'https://github.com/viaNEONIA/rakuCalendar', app: 'https://vianeonia.github.io/rakuCalendar/', featured: true, tested: true,
@@ -48,14 +78,14 @@ export const projects: Project[] = [
   },
   {
     slug: 'android-memo', name: '統合メモ', category: 'Androidアプリ',
-    description: 'URL・文章・画像・ファイルをまとめて管理するAndroidメモアプリ。Mozilla Readabilityによる記事表示と端末標準機能を使う日本語翻訳、ループスクロール、タグ別フォルダ、ピン留め、アーカイブに対応。v0.7.0-dev、単体試験66件成功。現行機能の実機動作・実用テストは利用者確認済み。',
+    description: 'URL・文章・画像・ファイルをまとめて管理するAndroidメモアプリ。Mozilla Readabilityによる記事表示と外部ブラウザー翻訳、ループスクロール、タグ別フォルダ、ピン留め、アーカイブに対応。v0.10.0-dev。写真撮影添付、記事の画像表示・オフライン保存に対応。現行機能の実機動作・実用テストは利用者確認済み。',
     status: '開発中', repository: 'https://github.com/viaNEONIA/Android-Memo', featured: true,
     tested: true,
-    highlights: ["Androidの共有メニューからURL・テキスト・画像・ファイルを保存","Mozilla Readabilityによる記事本文表示と端末標準の日本語翻訳","タグ別フォルダ、ピン留め、アーカイブ、ループスクロール","メモ情報のJSONバックアップ・追加復元に対応"],
+    highlights: ["Androidの共有メニューからURL・テキスト・画像・ファイルを保存","Mozilla Readabilityによる記事本文表示と外部ブラウザー翻訳","タグ別フォルダ、ピン留め、記事のオフライン保存、ループスクロール","撮影写真を含むZIPバックアップ・追加復元に対応"],
   },
   {
     slug: 'stocklite', name: 'StockLite', category: 'Webアプリ・PWA',
-    description: '数量・タグ・バーコードで管理する在庫管理PWA。iPhone/Androidの読取、バックアップ、Android写真OCRを開発中。現行機能の実機動作・実用テストは利用者確認済み。',
+    description: '数量・タグ・バーコードで管理する在庫管理PWA。v10.5.2-devでAndroid写真OCRの精度改善を検討中。現行機能の実機動作・実用テストは利用者確認済み。',
     status: '開発中', repository: 'https://github.com/viaNEONIA/stocklite', app: 'https://vianeonia.github.io/stocklite/', featured: true,
     tested: true,
     highlights: ["ブラウザで数量とタグを管理する在庫管理PWA","JANコード読取と在庫の絞り込み","端末内保存とバックアップ機能"],
@@ -76,7 +106,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'filehub', name: 'FileHub', category: '開発ツール',
-    description: 'WindowsのChrome/Edge向け、完全オフラインのファイル管理ツール。仕様設計とPhase 0の技術検証を進めるオフラインファイル管理ツール。製品機能の実装状況はリポジトリを参照。',
+    description: 'WindowsのChrome/Edge向け、完全オフラインのファイル管理ツール。Phase 0のWindows実機診断と技術検証を進めるオフラインファイル管理ツール。製品機能は未実装。',
     status: '技術検証中', repository: 'https://github.com/viaNEONIA/filehub', featured: true,
     highlights: ["PCブラウザ向けオフラインファイル管理を設計","Phase 0で技術構成を検証"],
   },
